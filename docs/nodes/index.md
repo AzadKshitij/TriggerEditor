@@ -42,7 +42,7 @@ Dock, a worked example, and the messages it can show.
 
     ---
 
-    Graph, Data Profile and Comment: look at the data and explain it. The table passes through unchanged.
+    Graph and Data Profile: look at the data and explain it. The table passes through unchanged.
 
 -   :lucide-search-check: **[Audit nodes](audit/index.md)**
 
@@ -77,7 +77,7 @@ Dock, a worked example, and the messages it can show.
 | Select items to test | Sample |
 | Spot weekend, round-sum or just-under-limit entries | Risk Filters |
 | Understand a new file | Data Profile |
-| Show a chart or leave a note | Graph, Comment |
+| Show a chart or leave a note | Graph, or a canvas comment |
 
 <a id="preview-versus-run"></a>
 
@@ -104,7 +104,7 @@ select another node, click the empty canvas, or close the document, and then eve
 So after typing, click away to see the result. Save and Run keep the pending change in the workflow and
 Run recalculates everything anyway.
 
-Exceptions to the "click away" rule: **Data Profile** and **Comment** update as soon as you change a
+Exceptions to the "click away" rule: **Data Profile** updates as soon as you change a
 setting. A few nodes do not run on 100 rows even in the preview: Benford reads up to a million
 rows, and Sample does not draw at all on more than 200,000 rows until you Run.
 

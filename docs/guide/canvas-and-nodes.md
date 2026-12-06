@@ -36,7 +36,7 @@ The palette tabs are named by what the nodes do:
 | Preparation | Aggregate, Cleansing, Date Helper, Filter, Find and Replace, Formula, Multi-Field Formula, Normalize, Record ID, Rows, Select, Select Records, Sort, Split, Text to Columns, Unique |
 | Join | Append, Fuzzy Match, Join, Reconcile, Union |
 | Transform | Count, Pivot, Running Total, SQL Query, Transpose, Unpivot, Window |
-| Report | Comment, Data Profile, Graph |
+| Report | Data Profile, Graph |
 | Audit | Benford, Duplicates, Gaps, Risk Filters, Sample |
 
 The palette itself is the authority on what is installed. Workpaper Output is described in [workpaper.md](workpaper.md).
@@ -204,7 +204,7 @@ Colours come from the active theme, so they may look slightly different in a lig
 
 When you change a setting in the Config Dock, the new value is stored at once (and is saved and undoable), but most nodes do **not** recompute on every keystroke. Instead the node shows the yellow "!" until you leave it: select another node, click the empty canvas, or close the window. At that moment the node recomputes on the live sample and the mark disappears. **Save** and **Run** do not need you to leave the node first: they pick up the current settings themselves.
 
-Data Profile and Comment are the exceptions: they update straight away.
+Data Profile is the exception: it updates straight away.
 
 ### The tooltip
 

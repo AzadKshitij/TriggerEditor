@@ -48,9 +48,9 @@ It does not build or edit workflows (use the editor), it has no screen to click,
 
 ## Installing and starting it
 
-!!! note "Not in the portable zip"
+!!! note "Not in the single-file build"
 
-    The single-file portable build of the alpha does not contain
+    The single-file build (the editor alone) does not contain
     `trigger-designer-cli`. Use a source checkout, or the program folder built by
     `scripts\build.bat`.
 

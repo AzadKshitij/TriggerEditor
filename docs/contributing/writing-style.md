@@ -65,7 +65,7 @@ Every node page states the rule in its own words, in Edge cases and limits:
 > While you edit, the node works on the first 100 rows and shows at most 100
 > output rows. A Run uses every row. Trust the Run.
 
-Do not paste the same paragraph into all 39 pages. Say what the 100-row sample
+Do not paste the same paragraph into all 38 pages. Say what the 100-row sample
 means for this node: a Count can only say 100, a Pivot can miss a header, an
 audit test can miss a duplicate that sits on row 4,000.
 

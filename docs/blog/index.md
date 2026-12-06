@@ -5,7 +5,7 @@ icon: lucide/newspaper
 # Blog
 
 Short how-to posts for Trigger Designer. Each post follows one task from start to
-finish on the portable build, `0.1.0a1`.
+finish on the current alpha build.
 
 - **Your first workflow: find duplicate rows in a CSV.** Read a file, tidy the
   column names, and find duplicates.
